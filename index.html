@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CareSphere AI</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header>
+  <div><h1>💙 CareSphere AI</h1><p>Care Beyond Technology</p></div>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-l="en" class="on">EN</button><button data-l="te">తెలుగు</button><button data-l="hi">हिन्दी</button>
+  </div>
+</header>
+<p class="note">Demo with fictional sample data · not medical advice</p>
+<main>
+  <section class="hello"><div class="av">GR</div><div><h2 id="name">Grandma Rose</h2><p data-t="role">Elderly user</p></div></section>
+
+  <section><h3 data-t="meds">Today's medicines</h3><ul id="meds"></ul></section>
+
+  <section><h3 data-t="readings">Health readings</h3>
+    <div class="grid" id="readings"></div></section>
+
+  <section><h3 data-t="appts">Appointments</h3><ul id="appts"></ul></section>
+
+  <section><h3 data-t="mood">How are you feeling?</h3>
+    <div class="moods" id="moods"></div></section>
+
+  <section><h3 data-t="timeline">Wellbeing timeline</h3><ol id="timeline" class="tl"></ol></section>
+
+  <section><h3 data-t="share">Share with caregiver</h3><div id="share"></div></section>
+
+  <section><h3 data-t="rx">Prescription explainer</h3>
+    <textarea id="rxin" rows="2">Tab Metformin 500mg 1-0-1 after food</textarea>
+    <button class="btn" id="explain" data-t="explain">Explain</button>
+    <p id="rxout" class="out" aria-live="polite"></p></section>
+</main>
+<script src="app.js"></script>
+</body></html>
